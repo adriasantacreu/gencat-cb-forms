@@ -2,7 +2,7 @@
 
 **Branca**: `001-cb-catalog` · **Creada**: 2026-09-29 · **Estat**: Validada per l'Adrià (2026-09-29)
 
-**Entrada**: fase 3 de `docs/plans/2026-09-29_proves-oficials-refet.md`. Decisions fixades: D3 (la BD viu aquí, ordre `cb index`), D4, només les 18 proves existents.
+**Entrada**: fase 3 de `tasques/plans/2026-09-29_proves-oficials-refet/PLA.md`. Decisions fixades: D3 (la BD viu aquí, ordre `cb index`), D4, només les 18 proves existents.
 
 ## Objectiu (dues coses, i ja n'hi ha una de feta)
 

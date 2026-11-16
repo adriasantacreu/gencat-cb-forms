@@ -11,7 +11,7 @@ Enunciats, dades, gràfics i respostes han de coincidir al 100 % amb els PDF ofi
 Una activitat = context + ítems (i sub-ítems). Cada ítem porta la seva pròpia captura, mai la del pare ni la d'un altre ítem, i el context es conserva a part.
 
 ### III. Esquema comú amb `pau-catalog`
-Mateixos camps (`id, etapa, materia, any, convocatoria, serie, activitat_id, numero, pare, punts, bloc, tema, enunciat_text, solucio_text, enunciat_img, solucio_img, context_img, font_pdf, pag`). El pla mestre és `docs/plans/2026-09-29_proves-oficials-refet.md` del workspace.
+Mateixos camps (`id, etapa, materia, any, convocatoria, serie, activitat_id, numero, pare, punts, bloc, tema, enunciat_text, solucio_text, enunciat_img, solucio_img, context_img, font_pdf, pag`). El pla mestre és `tasques/plans/2026-09-29_proves-oficials-refet/PLA.md` del workspace.
 
 ### IV. Res no és correcte fins que el `check` ho valida
 `cb check` (recompte per prova = registre, 0 captures repetides, auditoria OCR i de marges 100 % PASS) i un full de miniatures revisat per l'Adrià. Cap ✓ sense evidència.

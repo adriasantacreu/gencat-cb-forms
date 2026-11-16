@@ -13,6 +13,7 @@ import numpy as np
 from catalog import CB_DIR, WORKSPACE, connect
 
 POS = Path(__file__).resolve().parents[1] / "data" / "posicions.json"  # caché: captura → pàgina, x, y (al zoom de la prova)
+MAN = Path(__file__).resolve().parents[1] / "data" / "crops_manual.json"
 PEU = 808
 ZOOMS = (2.0, 200 / 72, 3.0, 1.5)
 MARGE = 6            # px blancs que es deixen sota l'última tinta
@@ -211,6 +212,7 @@ def ancora_titols(cs, page, z):
 
 def arregla(aplica: bool, cartes: Path, copia: Path, exclou=()) -> int:
     pos = json.loads(POS.read_text()) if POS.exists() else localitza()
+    cman = json.loads(MAN.read_text(encoding="utf-8")) if MAN.exists() else {}
     con, pdfs = connect(), _pdfs()
     font = {r[0]: r[1] for r in con.execute("SELECT prova, font_pdf FROM items GROUP BY prova")}
     cartes.mkdir(parents=True, exist_ok=True)
@@ -222,6 +224,8 @@ def arregla(aplica: bool, cartes: Path, copia: Path, exclou=()) -> int:
         d, ims = _pagines(pdfs[font[prova]], z)
         pags = defaultdict(list)
         for nom, (n, x, y, h, w, _) in info["fitxers"].items():
+            if f"{prova}/{nom}" in cman:
+                continue
             pags[n].append({"nom": nom, "x": x, "w": w, "y0": y, "y1": y + h, "o0": y, "o1": y + h})
         for n, cs in pags.items():
             a = ims[n].copy()
