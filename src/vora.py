@@ -43,8 +43,9 @@ def tinta_vora(g: np.ndarray, franja: int = 12) -> dict:
         vert = _regles(s.sum(axis=0) >= franja - 2)          # columnes amb ratlla vertical contínua
         fila = s[:2].copy()
         fila[:, vert] = False
-        amplada = (z[0] < 200).mean()
-        out[costat] = 0 if amplada > 0.7 else int(fila.sum())   # fila 0 = regla horitzontal → vora neta
+        # la regla horitzontal (marc de caixa) és a l'última fila, o a la penúltima si a sota no hi ha gens de tinta
+        regla = z[1] if not (z[0] < 200).any() else z[0]
+        out[costat] = 0 if (regla < 200).mean() > 0.7 else int(fila.sum())
     return out
 
 
