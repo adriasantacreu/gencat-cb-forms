@@ -8,4 +8,4 @@
 - [x] T006 `fulls.py` (`cb fulls`) i pujada a Drive — full de 18 proves al Drive
 - [x] T007 `data/cb_temes.csv` (bloc/tema, `revisat=no`) i `data/excepcions.csv` — `data/cb_temes.csv` (77 activitats, revisat=no)
 - [x] T008 Check diari, README, `docs/METODOLOGIA.md`, `scripts/comandes --readme` — fet (scripts/cb, check diari, README)
-- [ ] T009 PORTA: OK de l'Adrià als fulls de miniatures (18 proves)
+- [x] T009 PORTA: OK de l'Adrià a les captures (validades al novembre, confirmat 28/12). Formularis: institut refets el 16/11; les 6 còpies personals que faltaven (81 imatges), el 28/12, comprovades una per una
